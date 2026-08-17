@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/scala-data-quality-framework/scala-data-quality-framework.iml" filepath="$PROJECT_DIR$/.idea/modules/scala-data-quality-framework/scala-data-quality-framework.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/scala-data-quality-framework/scala-data-quality-framework.main.iml" filepath="$PROJECT_DIR$/.idea/modules/scala-data-quality-framework/scala-data-quality-framework.main.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/scala-data-quality-framework/scala-data-quality-framework.scala-data-quality-framework-build.iml" filepath="$PROJECT_DIR$/.idea/modules/scala-data-quality-framework/scala-data-quality-framework.scala-data-quality-framework-build.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/scala-data-quality-framework/scala-data-quality-framework.test.iml" filepath="$PROJECT_DIR$/.idea/modules/scala-data-quality-framework/scala-data-quality-framework.test.iml" />
+    </modules>
+  </component>
+</project>

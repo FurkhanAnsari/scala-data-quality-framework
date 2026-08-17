@@ -1,0 +1,24 @@
+check_name,status,details,metric
+Required Columns,PASS,All required columns are present,15
+Schema Validation,PASS,All expected column types are correct,15
+Duplicate Rows,PASS,No duplicate rows found,0
+Duplicate ID,PASS,No duplicate values found in Id,0
+ID Completeness,PASS,All records contain a valid Id,0
+Claim Cost Validation,PASS,All claim costs are present and non-negative,0
+Payer Coverage Validation,PASS,Payer coverage values are valid,0
+Date Validation,PASS,All START and STOP dates are valid,0
+Null Check - Id,PASS,0 null values (0.00%),0
+Null Check - START,PASS,0 null values (0.00%),0
+Null Check - STOP,PASS,0 null values (0.00%),0
+Null Check - PATIENT,PASS,0 null values (0.00%),0
+Null Check - ORGANIZATION,PASS,0 null values (0.00%),0
+Null Check - PROVIDER,PASS,0 null values (0.00%),0
+Null Check - PAYER,PASS,0 null values (0.00%),0
+Null Check - ENCOUNTERCLASS,PASS,0 null values (0.00%),0
+Null Check - CODE,PASS,0 null values (0.00%),0
+Null Check - DESCRIPTION,PASS,0 null values (0.00%),0
+Null Check - BASE_ENCOUNTER_COST,PASS,0 null values (0.00%),0
+Null Check - TOTAL_CLAIM_COST,PASS,0 null values (0.00%),0
+Null Check - PAYER_COVERAGE,PASS,0 null values (0.00%),0
+Null Check - REASONCODE,FAIL,"39,569 null values (74.17%)",39569
+Null Check - REASONDESCRIPTION,FAIL,"39,569 null values (74.17%)",39569
